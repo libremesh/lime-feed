@@ -1,32 +1,32 @@
 Package: altermundi-grafana
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, prometheus-node-push-influx, prometheus-node-exporter-lua, prometheus-node-exporter-lua-openwrt, prometheus-node-exporter-lua-wifi_stations, prometheus-node-exporter-lua-wifi-stations-extra, prometheus-node-exporter-lua-wifi-survey, prometheus-node-exporter-lua-wifi-params, prometheus-node-exporter-lua-location-latlon
 Source: /feed/packages/altermundi-grafana
 SourceName: altermundi-grafana
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: altermundi-grafana_26.325.15375~7a0c438_all.ipk
-Size: 1179
-SHA256sum: 4230e5ab294ff90677ca79a87d9cd2f5b1513423ac7f61ed3f93ee8903bd1714
+Filename: altermundi-grafana_26.350.31312~682d88d_all.ipk
+Size: 1181
+SHA256sum: 45ff1ba4f6d9aeb8780f5e7d43712ef716331c8a50f9453349abc680067955b0
 Description:  This metapackage installs and configures a statistics collector system
  that gathers data on the node and pushes to https://grafana.altermundi.net
 
 Package: auto-usb-wwan
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc
 Source: /feed/packages/auto-usb-wwan
 SourceName: auto-usb-wwan
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: auto-usb-wwan_26.325.15375~7a0c438_all.ipk
-Size: 1680
-SHA256sum: a816c507d8daf7f8b780131263b69fb2dd5b350fd2da5af94e985cc82e5e6994
+Filename: auto-usb-wwan_26.350.31312~682d88d_all.ipk
+Size: 1669
+SHA256sum: 5dfcf2a4e954e15f4328c6c0d6b98bf01ab2ab1882039fdb91c441d8fe1a5746
 Description:  After installing auto-usb-wwan, a hotplug.d script will detect when any USB WiFi device is connected,
  automatically configure it to connect as client to a predefined SSID/password and ask for DHCP.
  The idea is to provide internet access to a router, without needing to mess with LuCI or CLI.
@@ -34,51 +34,51 @@ Description:  After installing auto-usb-wwan, a hotplug.d script will detect whe
  By default, it will try connect to SSID "internet" with password "internet"
 
 Package: babeld-auto-gw-mode
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libubus-lua, watchping, lime-proto-babeld, lime-system
 Source: /feed/packages/babeld-auto-gw-mode
 SourceName: babeld-auto-gw-mode
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: babeld-auto-gw-mode_26.325.15375~7a0c438_all.ipk
-Size: 1684
-SHA256sum: 2f8edf7124fbcad30379edcfb7de10f5a98d0ce779eaf234fb8f7f7051e7daba
+Filename: babeld-auto-gw-mode_26.350.31312~682d88d_all.ipk
+Size: 1689
+SHA256sum: 3f50f4f283c3627a5d75b2134dca188f3ca6602cfaefbf7ebe7ec6fd0492b857
 Description:  Watchping hooks to set babeld Internet automatic announcements.
 
 Package: bandwidth-test
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, pv
 Source: /feed/packages/bandwidth-test
 SourceName: bandwidth-test
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://libremesh.org
 Maintainer: Ilario Gelmetti <iochesonome@gmail.com>
 Architecture: all
 Installed-Size: 10240
-Filename: bandwidth-test_26.325.15375~7a0c438_all.ipk
-Size: 3066
-SHA256sum: 226e28f156c9852aca9c51cf5d371c619d67e1c76e75f78d533ac54d5e4e1efb
+Filename: bandwidth-test_26.350.31312~682d88d_all.ipk
+Size: 3060
+SHA256sum: ee4d60f67ea6ba3c7f1f0eafcacabd161e3fe5e9baece9731b49df47a2aac98d
 Description:  Measure the maximum available bandwidth towards the internet, in the download direction.
  Downloading a list of files via HTTP connections.
 
 Package: batman-adv-auto-gw-mode
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, batctl, kmod-batman-adv, watchping, dnsmasq-dhcpv6, ip
 Source: /feed/packages/batman-adv-auto-gw-mode
 SourceName: batman-adv-auto-gw-mode
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: batman-adv-auto-gw-mode_26.325.15375~7a0c438_all.ipk
-Size: 1928
-SHA256sum: 99d39027f8c2d3305474fc925de680cca967ec22494ce7a14381e1f99c1e0edd
+Filename: batman-adv-auto-gw-mode_26.350.31312~682d88d_all.ipk
+Size: 1923
+SHA256sum: b8c68afd37c758fd2eabfa34466377dc1c5214c961ffdf1dc855f9714b3018dd
 Description:  Adds watchping hooks that set 
  gw_mode=server when WAN port gets internet access
  gw_mode=client when connection is severed
@@ -98,30 +98,30 @@ Depends: libc, bmx7-auto-gw-mode, pv
 Source: /feed/packages/bmx7-auto-gw-bw-mode
 SourceName: bmx7-auto-gw-bw-mode
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Pau Escrich <p4u@dabax.et>
 Architecture: all
 Installed-Size: 10240
 Filename: bmx7-auto-gw-bw-mode_0.0.1-r1_all.ipk
-Size: 2211
-SHA256sum: 1d0879f4c99a4810662d33fa39a9c01f1d2074639c779acb1ef6560488fc6a2c
+Size: 2210
+SHA256sum: 677c42873de36cc09be95776744894456a1d68a1dc3e9a87896c6dcee284bdf9
 Description:  Watchping hooks to set bmx7 Internet bandwidth announcement
 
 Package: bmx7-auto-gw-mode
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, bmx7, watchping, ip
 Source: /feed/packages/bmx7-auto-gw-mode
 SourceName: bmx7-auto-gw-mode
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Pau Escrich <p4u@dabax.et>
 Architecture: all
 Installed-Size: 10240
-Filename: bmx7-auto-gw-mode_26.325.15375~7a0c438_all.ipk
-Size: 1159
-SHA256sum: a61c9af0fb3dfa744de8eea09046201d9ca1a57c77e392475a62f2359cce5839
+Filename: bmx7-auto-gw-mode_26.350.31312~682d88d_all.ipk
+Size: 1153
+SHA256sum: 71931f54e733bf2f2f91df85a24804f31a35cc043f785cc32780b9660d206090
 Description:  Watchping hooks to set bmx7 Internet automatic announcements
 
 Package: bmx7-mdns
@@ -131,111 +131,111 @@ Source: /feed/packages/bmx7-mdns
 SourceName: bmx7-mdns
 License: GPL-2.0+
 Section: net
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/bmx-routing/bmx7
 Maintainer: Pau Escrich <p4u@dabax.net>
 Architecture: all
 Installed-Size: 20480
 Filename: bmx7-mdns_0.0.1-r1_all.ipk
-Size: 3731
-SHA256sum: 1da24003148f4175f8a1b5a45a4b8bd0491c5ffe865667dc63b0957f19eb0aef
+Size: 3727
+SHA256sum: e49d7d77f5e83752de89901747fc5af78e58ff362add96112d718cc9db2a8966
 Description:  Distributed DNS system using bmx7 sms plugin
 
 Package: check-date-http
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libuci-lua, lua
 Source: /feed/packages/check-date-http
 SourceName: check-date-http
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: check-date-http_26.325.15375~7a0c438_all.ipk
+Filename: check-date-http_26.350.31312~682d88d_all.ipk
 Size: 2732
-SHA256sum: 9daac47c245fa2290029dfc0d70657a5c963fb9fc5dfd761fedd6c41200f4a7f
+SHA256sum: dcf84218fcb046349e905c6b0ee69f1258653fd442f4c8d9234df1807d6fb816
 Description:  Check local time against a list of HTTP(s) services, if the time skew is
  more then 15 minutes, restart sysntpd to force time syncronization, or
  reset trought date command depending on configuration.
 
 Package: check-internet
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, uclient-fetch, lime-system, luci-lib-jsonc, libubus-lua
 Source: /feed/packages/check-internet
 SourceName: check-internet
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: check-internet_26.325.15375~7a0c438_all.ipk
-Size: 1693
-SHA256sum: f983d8b4d8e8eb9686c48d64ed072339ac5e7bbb7ad3a675b21cfa83799aaed8
+Filename: check-internet_26.350.31312~682d88d_all.ipk
+Size: 1695
+SHA256sum: 261d38b4ebdb5f3a8b3dcf9173bfcb15ebb83f39cd9511c959064e1ce6d42f24
 Description:  Simple script to verify that there is internet access.
 
 Package: eupgrade
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, lime-system, luci-lib-jsonc, luci-lib-nixio, libubus-lua, libuci-lua
 Source: /feed/packages/eupgrade
 SourceName: eupgrade
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 30720
-Filename: eupgrade_26.325.15375~7a0c438_all.ipk
-Size: 3828
-SHA256sum: 192b347b5e1605c0e5bb9deb01532ea36a4b4b35bedd9e36341382feba7948cd
+Filename: eupgrade_26.350.31312~682d88d_all.ipk
+Size: 3827
+SHA256sum: e28fb3cb46731d5b978f26a397e9fc2ffcb241937ff81e93b44f886a1343850f
 Description:  This eupgrade provides semi automated firmware upgrades.
 
 Package: first-boot-wizard
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system
 Source: /feed/packages/first-boot-wizard
 SourceName: first-boot-wizard
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 40960
-Filename: first-boot-wizard_26.325.15375~7a0c438_all.ipk
+Filename: first-boot-wizard_26.350.31312~682d88d_all.ipk
 Size: 7526
-SHA256sum: d0d6cbdbf102aeeb8091fb7560fca982e477f86bbe3418b7b5194681618c05d3
+SHA256sum: 7c14f9e75cbb1c6ceb7168bd4e195f65bd26515a97d568e708aede7089408f60
 Description:  Scans surrounding LibreMesh networks and joins them.
 
 Package: hotplug-initd-services
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libubox-lua, libubus-lua, lua, luci-lib-nixio
 Source: /feed/packages/hotplug-initd-services
 SourceName: hotplug-initd-services
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: hotplug-initd-services_26.325.15375~7a0c438_all.ipk
-Size: 1699
-SHA256sum: 6633a8b98ab8df6f0c64bb3a6cdd68a4e65131532406739a751263ef73987d23
+Filename: hotplug-initd-services_26.350.31312~682d88d_all.ipk
+Size: 1702
+SHA256sum: be18eba0b23c8e24bfe448cac383eb0d23d315aa24bf4646d11015fd4de438d0
 Description:  Provide trigger hotplug events when init.d services are started and
  stopped. Put your hooks into /etc/hotplug.d/initd/.
 
 Package: lime-ap-watchping
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, watchping, lime-system
 Source: /feed/packages/lime-ap-watchping
 SourceName: lime-ap-watchping
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Pau Escrich <p4u@dabax.et>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-ap-watchping_26.325.15375~7a0c438_all.ipk
-Size: 2201
-SHA256sum: ca5e74dc19de1cfa61b3e2fca9fe4d391521e82167232918ae05e0df33481710
+Filename: lime-ap-watchping_26.350.31312~682d88d_all.ipk
+Size: 2198
+SHA256sum: 108832e29504e685243acfcca031bf5a0c66e3e115666def0762c6f1170f253d
 Description:  Watchping hooks to change AP ssid when the network is down (i.e LibreMesh-Error).
  So the WiFi roaming is broken and the clients are not using the AP anymore until fixed.
 
@@ -245,30 +245,30 @@ Depends: libc, rpcd, uhttpd, uhttpd-mod-ubus, uhttpd-mod-lua, ubus-lime-location
 Source: /feed/packages/lime-app
 SourceName: lime-app
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://github.com/libremesh/lime-app
 Maintainer: German Ferrero <germanferrero@altermundi.net>
 Architecture: all
 Installed-Size: 757760
 Filename: lime-app_0.2.26-r2_all.ipk
-Size: 199105
-SHA256sum: dac90c7813cff82a4ebe9d7981e42bb7217a1f61a59d85b47e280c9671776af3
+Size: 199093
+SHA256sum: 89fb1ed7d93d873c0ccb3650bb29884737d828f1f93d8fc3c436c02013b2fe64
 Description:  Light webApp for LibreMesh over uhttpd
 
 Package: lime-debug
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, bandwidth-test, busybox, ethtool, iwinfo, iw, mtr, ip, iputils-ping, safe-reboot, netperf, pv, tcpdump-mini, bwm-ng, lime-report, iperf3
 Source: /feed/packages/lime-debug
 SourceName: lime-debug
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-debug_26.325.15375~7a0c438_all.ipk
-Size: 928
-SHA256sum: 806207732be20cb181296144c00289e6f5186599fa7398f1da82d3497cf93336
+Filename: lime-debug_26.350.31312~682d88d_all.ipk
+Size: 926
+SHA256sum: 584f6ed9e7eeb590710be706e8fc188a55c6026d2af701c2bed4e3f6b7fdb94a
 Description:  Debug utilities for LibreMesh nodes
 
 Package: lime-docs-minimal
@@ -277,14 +277,14 @@ Depends: libc
 Source: /feed/packages/lime-docs
 SourceName: lime-docs
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://libremesh.org/docs/
 Maintainer: Ilario Gelmetti <iochesonome@gmail.com>
 Architecture: all
 Installed-Size: 40960
 Filename: lime-docs-minimal_2026.04.07~3b58007_all.ipk
-Size: 9146
-SHA256sum: 45651f469e3ca0db8250f7df9783af22e27cc68db61a10827b1e5a12000aff53
+Size: 9140
+SHA256sum: 668b524ad2b45a4b00a4bdc2302adbbc18fa01f23f284c66c471063165850e69
 Description:  Minimal offline English documentation for LibreMesh firmware containing
  just a commented example of the main config file.
 
@@ -294,45 +294,45 @@ Depends: libc, lime-docs-minimal
 Source: /feed/packages/lime-docs
 SourceName: lime-docs
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://libremesh.org/docs/
 Maintainer: Ilario Gelmetti <iochesonome@gmail.com>
 Architecture: all
 Installed-Size: 92160
 Filename: lime-docs_2026.04.07~3b58007_all.ipk
-Size: 21542
-SHA256sum: b2f5874d4a25a4bed5a129759d681c25284d67844bb5033b65a6fec1f40a6dab
+Size: 21534
+SHA256sum: 5708c82793fd35350e63bd5c5e622ddef294d66e042cb2302e21a7dc68965120
 Description:  Offline documentation for LibreMesh firmware
 
 Package: lime-eth-config
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libubus-lua, lime-system, lua, luci-lib-jsonc
 Source: /feed/packages/lime-eth-config
 SourceName: lime-eth-config
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Asociación Civil Altermundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: lime-eth-config_26.325.15375~7a0c438_all.ipk
-Size: 2461
-SHA256sum: 49be56346a26aee8241babfa6b29dcc73ef79765e5bfd244be081f46f6dc5aa3
+Filename: lime-eth-config_26.350.31312~682d88d_all.ipk
+Size: 2452
+SHA256sum: 7c9726bbb2f6a3311b8d34bba66dd719705ce114d375e7945aec1c740b96131a
 Description:  Ethernet port configuration for LibreMesh Lime-App.
 
 Package: lime-hwd-ground-routing
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system, lua, libuci-lua
 Source: /feed/packages/lime-hwd-ground-routing
 SourceName: lime-hwd-ground-routing
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://libremesh.org
 Architecture: all
 Installed-Size: 10240
-Filename: lime-hwd-ground-routing_26.325.15375~7a0c438_all.ipk
+Filename: lime-hwd-ground-routing_26.350.31312~682d88d_all.ipk
 Size: 2029
-SHA256sum: a069554175c0c3a7312a7d38d4f9f01c29e19ac0c3d23de64eae210b3b49f1f8
+SHA256sum: 81cf77b38abd93cc8594d45f8931be9371fa53ae2e37d61b6cc5eba59dbda1b6
 Description:  This package helps you to configure setups involving ground routing.
  With ground routing we mean setups having LibreMesh on a router
  which is connected via cable(s), eventually through a switch,
@@ -342,365 +342,365 @@ Description:  This package helps you to configure setups involving ground routin
  switch port for each connected device in WDS mode.
 
 Package: lime-hwd-openwrt-wan
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system, lua, libuci-lua, lime-proto-wan
 Source: /feed/packages/lime-hwd-openwrt-wan
 SourceName: lime-hwd-openwrt-wan
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Architecture: all
 Installed-Size: 10240
-Filename: lime-hwd-openwrt-wan_26.325.15375~7a0c438_all.ipk
-Size: 1530
-SHA256sum: 6b8a2e6b36ad10ba143146b2ec9b2cd7596f16c98ba355fe68dbc7d92484222a
+Filename: lime-hwd-openwrt-wan_26.350.31312~682d88d_all.ipk
+Size: 1527
+SHA256sum: d9361b02ff7f848c385de587cea0d568573fd65d83531a92d254938c6342c94d
 Description:  Respect openwrt wan interface as default
 
 Package: lime-hwd-usbradio
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system, lua, libuci-lua, luci-lib-nixio
 Source: /feed/packages/lime-hwd-usbradio
 SourceName: lime-hwd-usbradio
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Architecture: all
 Installed-Size: 20480
-Filename: lime-hwd-usbradio_26.325.15375~7a0c438_all.ipk
-Size: 2261
-SHA256sum: a0bb7f7306d964acb37c738b0dcf20351ad5d8503551f33b6701c43110702cdd
+Filename: lime-hwd-usbradio_26.350.31312~682d88d_all.ipk
+Size: 2255
+SHA256sum: 5f747b23a4c450a0bd8e254e35b2b297f4337c5103c823acbf99b6f2be70d65b
 Description:  LiMe hardware detection usb radio support
 
 Package: lime-hwd-watchcat
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system, lua, watchcat
 Source: /feed/packages/lime-hwd-watchcat
 SourceName: lime-hwd-watchcat
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Architecture: all
 Installed-Size: 10240
-Filename: lime-hwd-watchcat_26.325.15375~7a0c438_all.ipk
-Size: 1551
-SHA256sum: c68ffc8e5fe4c0d2379f437165144a4a0efb60d610cc79f29de245db00b2b7d3
+Filename: lime-hwd-watchcat_26.350.31312~682d88d_all.ipk
+Size: 1556
+SHA256sum: 47fe28525a8b0eea950107000735c737ed2384904247ef86de38ce732ae4e0be
 Description:  Integrates OpenWrt’s watchcat into LibreMesh as a hardware-detection
  module (HWD), reading ‘config hwd_watchcat’ from the LibreMesh UCI
  and generating the real /etc/config/watchcat entries.
 
 Package: lime-owut
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, owut
 Source: /feed/packages/lime-owut
 SourceName: lime-owut
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Samuele Longhi <agave@dracaena.it>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-owut_26.325.15375~7a0c438_all.ipk
-Size: 1200
-SHA256sum: 26f20d4b788895b278a0f6d669c0949a5e0c86f4db4627bae7d2c74ab8d391dc
+Filename: lime-owut_26.350.31312~682d88d_all.ipk
+Size: 1194
+SHA256sum: 87eaee7b3bb60f77e0adb39f5a7353bbfc5f1a761cec25104996917cc05ab4a6
 Description:  The OpenWrt Upgrade Tool (owut) with uci-defaults scripts to also use the LibreMesh package repositories.
 
 Package: lime-proto-anygw
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, dnsmasq-dhcpv6, kmod-nft-bridge, libuci-lua, lime-system, lua, kmod-macvlan, shared-state, shared-state-dnsmasq_leases, luci-lib-nixio, firewall4
 Source: /feed/packages/lime-proto-anygw
 SourceName: lime-proto-anygw
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 20480
-Filename: lime-proto-anygw_26.325.15375~7a0c438_all.ipk
-Size: 2909
-SHA256sum: 57cfad498dd2db4778e6ecb0a303e165de5443abdc4849fdd40fe1282f1dd936
+Filename: lime-proto-anygw_26.350.31312~682d88d_all.ipk
+Size: 2905
+SHA256sum: 059527c1f6f8e3594233bb65432d379495cfab635ae20891678f3d1a741e402c
 Description:  LiMe anygw proto support
 
 Package: lime-proto-babeld
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, babeld, lime-system, luci-lib-nixio
 Source: /feed/packages/lime-proto-babeld
 SourceName: lime-proto-babeld
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/libremesh/lime-packages/
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-babeld_26.325.15375~7a0c438_all.ipk
-Size: 2023
-SHA256sum: 3a82ec5f56ad027a710c70c851f623068411c0c7e924baf4549a01411f8e46af
+Filename: lime-proto-babeld_26.350.31312~682d88d_all.ipk
+Size: 2027
+SHA256sum: ebd48c94f2d5388e3014057acb185438088b4105ede94e3a3fb2f8950d8c44d1
 Description:  LiMe babeld proto support
 
 Package: lime-proto-batadv
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system, lua, libuci-lua, kmod-batman-adv, luci-lib-nixio
 Source: /feed/packages/lime-proto-batadv
 SourceName: lime-proto-batadv
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/libremesh/lime-packages/
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-batadv_26.325.15375~7a0c438_all.ipk
-Size: 2095
-SHA256sum: 2e9eb8c31d37e3a5706a20d8b58562e6cef6109874c04ccc8d8048fa8e8c8df8
+Filename: lime-proto-batadv_26.350.31312~682d88d_all.ipk
+Size: 2092
+SHA256sum: 97a6c3e0508471056aa65661cc73a45194b63fc4cd583b89501bc767f9a4a233
 Description:  LiMe batman-adv proto support
 
 Package: lime-proto-bgp
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, bird1-ipv4, bird1-ipv6, lime-system, lua, luci-lib-nixio
 Source: /feed/packages/lime-proto-bgp
 SourceName: lime-proto-bgp
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@diveni.re>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-bgp_26.325.15375~7a0c438_all.ipk
-Size: 1956
-SHA256sum: 23730783eadbd8162eb0a49e89ed460c70c04b700814590a7c3c8d4351bbbcd2
+Filename: lime-proto-bgp_26.350.31312~682d88d_all.ipk
+Size: 1957
+SHA256sum: 63d15d47ac05cc0c6e5f6cbd3ef7caac5b4ee39fd9aaa3c07222f680b921a94b
 Description:  LiMe BGP proto support
 
 Package: lime-proto-bmx7
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, bmx7, bmx7-json, bmx7-sms, bmx7-table, bmx7-uci-config, bmx7-tun, lime-system, lua, libuci-lua, luci-lib-nixio, kmod-nft-bridge, firewall4
 Source: /feed/packages/lime-proto-bmx7
 SourceName: lime-proto-bmx7
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/libremesh/lime-packages/
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 20480
-Filename: lime-proto-bmx7_26.325.15375~7a0c438_all.ipk
-Size: 3310
-SHA256sum: fa4670b76dde6fe6d6760b5e3b53f8c0e69a1d320f2bd913e67a03fe76048430
+Filename: lime-proto-bmx7_26.350.31312~682d88d_all.ipk
+Size: 3302
+SHA256sum: 0e28743c5a52a87ad62c314e9c0fc7e99339e3b70aaffb5877616dc61753cffd
 Description:  LiMe Bmx7 proto support
 
 Package: lime-proto-olsr2
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, lime-system, oonf-olsrd2, luci-lib-ip, luci-lib-nixio
 Source: /feed/packages/lime-proto-olsr2
 SourceName: lime-proto-olsr2
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gabriel <gabriel@autistici.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-olsr2_26.325.15375~7a0c438_all.ipk
-Size: 1689
-SHA256sum: c742c1defddb6090d94d816aaafea7128f462c787b981cbade1ecb7e01d97da8
+Filename: lime-proto-olsr2_26.350.31312~682d88d_all.ipk
+Size: 1674
+SHA256sum: d846fa64dccb1c917b2c72cad224391adc8b44ea44e636e618846b5eedc2946d
 Description:  LiMe OLSR2 proto support (IPv4/v6)
 
 Package: lime-proto-olsr6
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, lime-system, olsrd, olsrd-mod-jsoninfo, luci-lib-ip, luci-lib-nixio
 Source: /feed/packages/lime-proto-olsr6
 SourceName: lime-proto-olsr6
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: leonaard <leone@inventati.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-olsr6_26.325.15375~7a0c438_all.ipk
-Size: 1596
-SHA256sum: de52dd76a1a1291981daaaeffef2094d3cdbf27c2bb9cdb38c151d3952b13038
+Filename: lime-proto-olsr6_26.350.31312~682d88d_all.ipk
+Size: 1589
+SHA256sum: 98bb7290c401439168c48ef2af638302a302e67b107a482507735453e6dcbe99
 Description:  LiMe OLSR proto support (IPv6)
 
 Package: lime-proto-olsr
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, lime-system, olsrd, olsrd-mod-jsoninfo, kmod-ipip, luci-lib-ip, luci-lib-nixio
 Source: /feed/packages/lime-proto-olsr
 SourceName: lime-proto-olsr
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: leonaard <leone@inventati.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-olsr_26.325.15375~7a0c438_all.ipk
-Size: 1737
-SHA256sum: 384ecb8bb93b420d8cf9cb9ba86cbf89bd895a2ce68ca2abb40edd575d946e70
+Filename: lime-proto-olsr_26.350.31312~682d88d_all.ipk
+Size: 1723
+SHA256sum: 34954bc5d9cc9de59ff997bd159723f284fa5ca3353f5917b71238cdb47ec576
 Description:  LiMe OLSR proto support (IPv4)
 
 Package: lime-proto-wan
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, firewall4, lime-system, lua, libuci-lua
 Source: /feed/packages/lime-proto-wan
 SourceName: lime-proto-wan
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/libremesh/lime-packages/
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-proto-wan_26.325.15375~7a0c438_all.ipk
+Filename: lime-proto-wan_26.350.31312~682d88d_all.ipk
 Size: 1592
-SHA256sum: eafb9e9eb4baf788b5fa7b4bca14d0c4385523047c71ec20c3f56f2f7e8e84ba
+SHA256sum: b5b1e3ae0a0113d1173141921e2e8f90073a9f38fcb3346735e3ae5e30042954
 Description:  LiMe wan proto support
 
 Package: lime-report
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc
 Source: /feed/packages/lime-report
 SourceName: lime-report
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://libremesh.org
 Maintainer: Ilario Gelmetti <iochesonome@gmail.com>
 Architecture: all
 Installed-Size: 10240
-Filename: lime-report_26.325.15375~7a0c438_all.ipk
+Filename: lime-report_26.350.31312~682d88d_all.ipk
 Size: 2240
-SHA256sum: c0ad71fd23a835dc0b1a41e23b1ad6d9da3585a2ea38224e4e3e59dfa250f0db
+SHA256sum: 2f3d8548206a6f8378c30554a2b4c4d0a34d7c935b185cf3f251ee25d5949bef
 Description:  Outputs a report about the status and the main configuration
  of a LibreMesh node, useful for debugging and issues reporting.
 
 Package: lime-smart-wifi
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lime-system
 Source: /feed/packages/lime-smart-wifi
 SourceName: lime-smart-wifi
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: https://github.com/libremesh/lime-packages/
 Maintainer: Paul Spooren <paul@spooren.de>
 Architecture: all
 Installed-Size: 20480
-Filename: lime-smart-wifi_26.325.15375~7a0c438_all.ipk
-Size: 2520
-SHA256sum: cb9ceab0fab082c89bbdfe5a0873a9c0613fc660f63b3cbcf769c48f90dcb7dd
+Filename: lime-smart-wifi_26.350.31312~682d88d_all.ipk
+Size: 2516
+SHA256sum: e547d317feda7126eb2945026154a526af053976fcb4896f98755c7daa7f2249
 Description:  Automatically configure wifi mesh and ap based on existing radios
 
 Package: lime-system
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, firewall4, kmod-macvlan, libiwinfo-lua, lua, libuci-lua, luci-lib-ip, luci-lib-nixio, luci-lib-jsonc, rpcd-mod-rpcsys, rpcd
 Source: /feed/packages/lime-system
 SourceName: lime-system
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@eigenlab.org>
 Architecture: all
 Installed-Size: 133120
-Filename: lime-system_26.325.15375~7a0c438_all.ipk
-Size: 23814
-SHA256sum: 2ce8d1bcf26ff702f6c05fd6f620bee176369183857b6b07eb0a2126a6d1f925
+Filename: lime-system_26.350.31312~682d88d_all.ipk
+Size: 23804
+SHA256sum: 8ca6f4123c2c40635cdae5ccef6a8f50f98dfd9a03798d7b51ce8e3c6eb00b43
 Description:  LibreMesh is a modular meta-firmware this package provide the core of it
  which articulates all LiMe modules around it
 
 Package: miniserver-client
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, prometheus-node-push-influx, prometheus-node-exporter-lua, prometheus-node-exporter-lua-openwrt, prometheus-node-exporter-lua-wifi_stations, prometheus-node-exporter-lua-wifi-stations-extra, prometheus-node-exporter-lua-wifi-survey, prometheus-node-exporter-lua-wifi-params, prometheus-node-exporter-lua-location-latlon
 Source: /feed/packages/miniserver-client
 SourceName: miniserver-client
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: miniserver-client_26.325.15375~7a0c438_all.ipk
-Size: 1928
-SHA256sum: 9fe2d9ab72e52d4387facdefff3e186e58a7ad86152405ea06c42a8b50e75fd5
+Filename: miniserver-client_26.350.31312~682d88d_all.ipk
+Size: 1918
+SHA256sum: 6d0714144b8d9641e945b559275b9d2f4cff40079a2a00235ecc68efc2e7ba04
 Description:  This metapackage installs and configures a statistics collector system
  that gathers data on the node and pushes to a local "miniserver"
  reachable on the local network.
 
 Package: pirania
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, nftables, kmod-nft-bridge, shared-state, shared-state-pirania, uhttpd-mod-lua, lime-system, luci-lib-jsonc, luci-lib-nixio, libubus-lua, libuci-lua
 Source: /feed/packages/pirania
 SourceName: pirania
 Section: net
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Luandro <luandro@gmail.com>
 Architecture: all
 Installed-Size: 133120
-Filename: pirania_26.325.15375~7a0c438_all.ipk
-Size: 27632
-SHA256sum: e3145b32babd2db0f4ec246d67cc10488dc10e98fcb3f0cf591c66a2ae155785
+Filename: pirania_26.350.31312~682d88d_all.ipk
+Size: 27636
+SHA256sum: 7f50a6ea00ea6e4ba4aae423dee38955b32201eb86ffac663c6af493256d599c
 Description:  Captive Portal for routers that want to share their Internet connection via vouchers.
 
 Package: prometheus-node-exporter-lua-location-latlon
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, iw, libubus-lua
 Source: /feed/packages/prometheus-node-exporter-lua-location-latlon
 SourceName: prometheus-node-exporter-lua-location-latlon
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: prometheus-node-exporter-lua-location-latlon_26.325.15375~7a0c438_all.ipk
-Size: 1239
-SHA256sum: 35fbac0286c64cf686a3d82bb20b07d19a69a4f43e5a2f4855bbde77be5684f9
+Filename: prometheus-node-exporter-lua-location-latlon_26.350.31312~682d88d_all.ipk
+Size: 1234
+SHA256sum: f7f42cd665aa7632315d2a0e14435e971e6be66a5900247b56e6f0e920738e31
 Description:  Prometheus node exporter (location_latlon collector)
 
 Package: prometheus-node-exporter-lua-wifi-params
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, iw
 Source: /feed/packages/prometheus-node-exporter-lua-wifi-params
 SourceName: prometheus-node-exporter-lua-wifi-params
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: prometheus-node-exporter-lua-wifi-params_26.325.15375~7a0c438_all.ipk
-Size: 1255
-SHA256sum: 1f327560936801d25c0cca8eb98017582f8e51ab14e3e26b6d7966ecdbf98bd2
+Filename: prometheus-node-exporter-lua-wifi-params_26.350.31312~682d88d_all.ipk
+Size: 1254
+SHA256sum: a61848c84331ff5a98e7e35c7268d5fcd39790d31684a94dc2f5acc9d81ca124
 Description:  Prometheus node exporter (wifi_params collector)
 
 Package: prometheus-node-exporter-lua-wifi-stations-extra
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, iw, libubus-lua
 Source: /feed/packages/prometheus-node-exporter-lua-wifi-stations-extra
 SourceName: prometheus-node-exporter-lua-wifi-stations-extra
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: prometheus-node-exporter-lua-wifi-stations-extra_26.325.15375~7a0c438_all.ipk
-Size: 1898
-SHA256sum: 7489fca1979da8fb3cd78bf0ed7d36485c47d9614e7fbd3f9bdb8cd18ce67b5e
+Filename: prometheus-node-exporter-lua-wifi-stations-extra_26.350.31312~682d88d_all.ipk
+Size: 1900
+SHA256sum: 458385e189873198332e074d97abb2924431736f0fd445a927810c3bb042097b
 Description:  Prometheus node exporter (wifi_stations_extra collector)
 
 Package: prometheus-node-exporter-lua-wifi-survey
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, iw, libubus-lua
 Source: /feed/packages/prometheus-node-exporter-lua-wifi-survey
 SourceName: prometheus-node-exporter-lua-wifi-survey
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: prometheus-node-exporter-lua-wifi-survey_26.325.15375~7a0c438_all.ipk
-Size: 1638
-SHA256sum: 9a30f0caf099b40b1246c0168d04f686b58dd346033beda81850a1e96562a0e9
+Filename: prometheus-node-exporter-lua-wifi-survey_26.350.31312~682d88d_all.ipk
+Size: 1635
+SHA256sum: 9ed6e3b56dc9ca1611c36a839743b1c6c8f7a7c830ad87d43401bae4203e8e2d
 Description:  Prometheus node exporter (wifi_survey collector)
 
 Package: prometheus-node-push-influx
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libuci-lua, luasocket, libubus-lua
 Source: /feed/packages/prometheus-node-push-influx
 SourceName: prometheus-node-push-influx
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: prometheus-node-push-influx_26.325.15375~7a0c438_all.ipk
+Filename: prometheus-node-push-influx_26.350.31312~682d88d_all.ipk
 Size: 3506
-SHA256sum: 62ebc2437d2572755f71d2fd72cb3b95f488684d203d58990dcac15125e44f50
+SHA256sum: 4d840372e3c1da4ac9a95d4c6a273a3a10649b0333b557761db4ac22356669fa
 Description:  Collects the same statistics as prometheus-node-exporter-lua,
  but instead of exposing them as a server, with prometheus syntax,
  pushes them using influx line protocol over TCP
@@ -713,30 +713,30 @@ Source: /feed/packages/random-numgen
 SourceName: random-numgen
 License: GPL-3.0-or-later
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Ilario Gelmetti <ilario@sindominio.net>
 Architecture: all
 Installed-Size: 10240
 Filename: random-numgen_0.0.1-r1_all.ipk
-Size: 1149
-SHA256sum: 7d7b56c9074fb80b498f8b5d475446cf503dd1477a14412283543ba99373d20b
+Size: 1148
+SHA256sum: 669283477ef612237a50488463429d8ef891442c67854d5b3133aee070b67b91
 Description:  Offers an alternative to the RANDOM shell variable,
  generating a pseudo-random integer number from 0 to
  65535 using /dev/urandom as a random data source.
 
 Package: safe-reboot
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc
 Source: /feed/packages/safe-reboot
 SourceName: safe-reboot
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: safe-reboot_26.325.15375~7a0c438_all.ipk
-Size: 3180
-SHA256sum: 8b5dc6babd65baeba6745b6563cdc1e7556012db6af6ced6c3f4c2efa0ecffa2
+Filename: safe-reboot_26.350.31312~682d88d_all.ipk
+Size: 3175
+SHA256sum: 970fa0cde60593548c0db0e83dcc3edd37cba7355a09b9b231037162d90c0de2
 Description:  When you run safe-reboot specifying a grace time, it makes a backup of /etc at that point,
  and after the grace time reboots the system. At the next boot, it waits again for a timeout;
  if you can't login and delete the backup, it will restore it and reboot.
@@ -747,18 +747,18 @@ Description:  When you run safe-reboot specifying a grace time, it makes a backu
  for the revert timeout.
 
 Package: safe-upgrade
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua-argparse, luci-lib-jsonc, lime-system
 Source: /feed/packages/safe-upgrade
 SourceName: safe-upgrade
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: safe-upgrade_26.325.15375~7a0c438_all.ipk
-Size: 5314
-SHA256sum: bc9097f8bf5d0c6432db390cb5d75cacd789200f26636c943f012b291d5da374
+Filename: safe-upgrade_26.350.31312~682d88d_all.ipk
+Size: 5311
+SHA256sum: 3e323c29d52017023a4661e2b6c76683ec84f3af2c4a3ac3ea7845283857013b
 Description:  safe-upgrade provides safe firmware upgrades using two partitions and a
  confirmation step. See safe-upgrade/Readme.md for more details.
 
@@ -769,404 +769,404 @@ Source: /feed/packages/shared-state-async
 SourceName: shared-state-async
 License: AGPL-3.0-only
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Asociación Civil Altermundi <info@altermundi.net>
 Architecture: x86_64
 Installed-Size: 245760
 Filename: shared-state-async_2024.05.13~db58e3d-r1_x86_64.ipk
-Size: 99283
-SHA256sum: 893a6231069ee339062ea4cb4453531eb4f917eb8ce2920b586d553908dcec24
+Size: 99266
+SHA256sum: 8701e177e5e7c0898dec3c35ce20052c647b12fbbb20d2047f7ea96b7e47a0b2
 Description:  shared-state re-written in C++20 and corotuines to handle information exchange between network nodes more efficiently.
 
 Package: shared-state-babel_links_info
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, ubus-lime-utils, libubus-lua, shared-state-ref_state_commons, shared-state-async
 Source: /feed/packages/shared-state-babel_links_info
 SourceName: shared-state-babel_links_info
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Asociación Civil Altermundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-babel_links_info_26.325.15375~7a0c438_all.ipk
-Size: 1915
-SHA256sum: b933bb05cf94320421e2dcf9db31babd4294b93abb4f47e54a94a6658dc94754
+Filename: shared-state-babel_links_info_26.350.31312~682d88d_all.ipk
+Size: 1913
+SHA256sum: 2413bd6009d1151ae74479da1e53ad42064fed52db00d15892afca005ef7af87
 Description:  Synchronize Babel links information beween nodes.
 
 Package: shared-state-babeld_hosts
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, hotplug-initd-services, lua, luci-lib-jsonc, shared-state
 Source: /feed/packages/shared-state-babeld_hosts
 SourceName: shared-state-babeld_hosts
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-babeld_hosts_26.325.15375~7a0c438_all.ipk
-Size: 2092
-SHA256sum: 128d0f0fb9b0a1fe1a4a75745ba0f070c704b9f8121f26822aa0c26d5a5dcb60
+Filename: shared-state-babeld_hosts_26.350.31312~682d88d_all.ipk
+Size: 2091
+SHA256sum: 9a0e84be58d2a62e660b70ece8f7907ffd60f993193a88d41f620635aefd997b
 Description:  Maintain a shared babel_id-hostname translation table, provides also
  bab2host and host2bab commands.
 
 Package: shared-state-bat_hosts
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libubus-lua, lime-system, lua, luci-lib-jsonc, luci-lib-nixio, shared-state-async
 Source: /feed/packages/shared-state-bat_hosts
 SourceName: shared-state-bat_hosts
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Asociación Civil Altermundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 30720
-Filename: shared-state-bat_hosts_26.325.15375~7a0c438_all.ipk
-Size: 3084
-SHA256sum: 19902a907595354d1fc0ad1f8eb1d9ff17466bd5fb1047e3597411921a7246b5
+Filename: shared-state-bat_hosts_26.350.31312~682d88d_all.ipk
+Size: 3082
+SHA256sum: 52439a9c0c61655b7e98d83df4f597f5b867529fc0a548fc489ccd38e98628e6
 Description:  Syncronize bat-hosts beween nodes, provides also mac2bat and bat2mac.
 
 Package: shared-state-bat_links_info
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, ubus-lime-utils, lime-system, batctl-default, shared-state-ref_state_commons, shared-state-async
 Source: /feed/packages/shared-state-bat_links_info
 SourceName: shared-state-bat_links_info
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Javier <jjorge@inti.gob.ar>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-bat_links_info_26.325.15375~7a0c438_all.ipk
-Size: 2082
-SHA256sum: f40fb6c3e5a70cc91d48e089df98df45f13bd728d5f2db5720496f04f7bf9001
+Filename: shared-state-bat_links_info_26.350.31312~682d88d_all.ipk
+Size: 2080
+SHA256sum: 779b3b4f68b0367e4ce23b05c643347ef53b5221f6b2a6b068e156d40d66befe
 Description:  Syncronize batman protocol links information beween nodes.
 
 Package: shared-state-dnsmasq_hosts
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, shared-state
 Source: /feed/packages/shared-state-dnsmasq_hosts
 SourceName: shared-state-dnsmasq_hosts
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: shared-state-dnsmasq_hosts_26.325.15375~7a0c438_all.ipk
-Size: 1687
-SHA256sum: e9eba594753a59c4fc5d56ee919a52b6ee8491c75c49b4e748ee7ca7a1a5c1d3
+Filename: shared-state-dnsmasq_hosts_26.350.31312~682d88d_all.ipk
+Size: 1688
+SHA256sum: 54ac57203f9286c3088eff2ed815882fde568cb0671ad08b2e24e930286de1ae
 Description:  Syncronize dnsmasq hosts beween nodes.
 
 Package: shared-state-dnsmasq_leases
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libuci-lua, lua, luci-lib-jsonc, shared-state, shared-state-dnsmasq_hosts, luci-lib-nixio
 Source: /feed/packages/shared-state-dnsmasq_leases
 SourceName: shared-state-dnsmasq_leases
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-dnsmasq_leases_26.325.15375~7a0c438_all.ipk
-Size: 2837
-SHA256sum: ffe447cdf080dd6279f28e5aeda2f979d7fe2eb4a590005a59b4d608f4fb8b13
+Filename: shared-state-dnsmasq_leases_26.350.31312~682d88d_all.ipk
+Size: 2840
+SHA256sum: 23412af9659a9b9102b0af212d9e20cb76131abc4faf93f53fb19223fa37a941
 Description:  Syncronize dnsmasq leases beween nodes.
 
 Package: shared-state-dnsmasq_servers
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, shared-state
 Source: /feed/packages/shared-state-dnsmasq_servers
 SourceName: shared-state-dnsmasq_servers
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gui iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: shared-state-dnsmasq_servers_26.325.15375~7a0c438_all.ipk
-Size: 1983
-SHA256sum: 294981f1c7494fc68b2f9a8965be05130af3533582eb868da14c76273252571b
+Filename: shared-state-dnsmasq_servers_26.350.31312~682d88d_all.ipk
+Size: 1979
+SHA256sum: 1581ae5381312a1492034fd911f5c66cd964470a222e4b15ba0a9574d6519f93
 Description:  Generates 'server' lines in dnsmasq config, so that domain zones published
  by other nodes in the mesh can be resolved transparently.
 
 Package: shared-state-network_nodes
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, shared-state, shared-state-nodes_and_links, lime-system, luci-lib-jsonc, libubus-lua
 Source: /feed/packages/shared-state-network_nodes
 SourceName: shared-state-network_nodes
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Asociacion Civil Altermundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-network_nodes_26.325.15375~7a0c438_all.ipk
-Size: 2911
-SHA256sum: c6418a2758141ffa06b5c6389644231d7fd6dd6ea79f568b34a5a51c83675b39
+Filename: shared-state-network_nodes_26.350.31312~682d88d_all.ipk
+Size: 2917
+SHA256sum: 47b946b7621d97f1dd832093e7e8e8c6b6a789ccfc3501326dccdf4cc71e5446
 Description:  Provides data-type for network nodes marked as reliable by user via lime-app
 
 Package: shared-state-node_info
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, ubus-lime-utils, lime-system, ubus-lime-location, shared-state-ref_state_commons, shared-state-async
 Source: /feed/packages/shared-state-node_info
 SourceName: shared-state-node_info
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Javier <jjorge@inti.gob.ar>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-node_info_26.325.15375~7a0c438_all.ipk
-Size: 1928
-SHA256sum: ca4beb2b1cab942d053b80e5faa44821f4f151be4a32f072d7dde7bf5dac611e
+Filename: shared-state-node_info_26.350.31312~682d88d_all.ipk
+Size: 1930
+SHA256sum: 0603d95a76d4031600f6b3c4771289954a075943737e20fed034248903a9b8b8
 Description:  Syncronize node information beween nodes.
 
 Package: shared-state-nodes_and_links
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, shared-state, ubus-lime-location
 Source: /feed/packages/shared-state-nodes_and_links
 SourceName: shared-state-nodes_and_links
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Nicolas Pace <nico@libre.ws>
 Architecture: all
 Installed-Size: 10240
-Filename: shared-state-nodes_and_links_26.325.15375~7a0c438_all.ipk
-Size: 1411
-SHA256sum: 10fc5cb629b7733147a93a4e70d1a2aa81d8f9d2164a545543083b1296a5fb68
+Filename: shared-state-nodes_and_links_26.350.31312~682d88d_all.ipk
+Size: 1408
+SHA256sum: 5586a9af08249c4360d578e36c4bb2af290d42a3aefe63330e37facb6b312581
 Description:  Syncronize nodes_and_links beween nodes.
 
 Package: shared-state-persist
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, block-mount, kmod-usb-storage, kmod-fs-vfat, shared-state, luci-lib-nixio
 Source: /feed/packages/shared-state-persist
 SourceName: shared-state-persist
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Marcos Gutierrez <gmacos@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: shared-state-persist_26.325.15375~7a0c438_all.ipk
+Filename: shared-state-persist_26.350.31312~682d88d_all.ipk
 Size: 1941
-SHA256sum: 4eaa73dc3bb02d0b10a8ad59b092a1af1571772ff7819e347682db00a81e5259
+SHA256sum: d8a9c69b55fb7285d54c73d3070d79e1b012670eb06e48be5768791c4728b941
 Description:  Detects block-mount storage devices and configures shared-state so that status persists on those devices.
 
 Package: shared-state-pirania
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, shared-state
 Source: /feed/packages/shared-state-pirania
 SourceName: shared-state-pirania
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Asociación Civil AlterMundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-pirania_26.325.15375~7a0c438_all.ipk
-Size: 2139
-SHA256sum: bfee641c07f05b8be3288e6458f9272416e01e186f6644ef3f94e44d926e2115
+Filename: shared-state-pirania_26.350.31312~682d88d_all.ipk
+Size: 2141
+SHA256sum: 011d82f0c654efb34b9fa564431e344462e5d2eade1443a509e03001aa519cd4
 Description:  Syncronize valid pirania vauchers beween nodes
 
 Package: shared-state-ref_state_commons
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, ubus-lime-utils, lime-system, shared-state-async
 Source: /feed/packages/shared-state-ref_state_commons
 SourceName: shared-state-ref_state_commons
 Section: lime
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Javier <jjorge@inti.gob.ar>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-ref_state_commons_26.325.15375~7a0c438_all.ipk
-Size: 2262
-SHA256sum: 4ff6afa201e6c260b30fda574487d74de04cddc50ca4f44c88a275c024e128ef
+Filename: shared-state-ref_state_commons_26.350.31312~682d88d_all.ipk
+Size: 2266
+SHA256sum: e8c01541b802d75a534b187f2719193f8defbe4a30a9e99971362c94eb748ac2
 Description:  Common components for reference satate datypes
 
 Package: shared-state-wifi_links_info
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, luci-lib-jsonc, ubus-lime-utils, lime-system, libiwinfo-lua, shared-state-ref_state_commons, shared-state-async
 Source: /feed/packages/shared-state-wifi_links_info
 SourceName: shared-state-wifi_links_info
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Asociación Civil Altermundi <info@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: shared-state-wifi_links_info_26.325.15375~7a0c438_all.ipk
-Size: 1874
-SHA256sum: a5d34b1c964a56c89d36ea5e8f3736a7ff064effb0ce428beedcd2f0e5ea07f7
+Filename: shared-state-wifi_links_info_26.350.31312~682d88d_all.ipk
+Size: 1872
+SHA256sum: bb52b8fd9506835cd266b207ccf79a9bf786f9777792079399fe2ac014f2bc5f
 Description:  Syncronize links information beween nodes.
 
 Package: shared-state
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, libuci-lua, lime-system, lua, luci-lib-jsonc, luci-lib-nixio, iputils-ping, uclient-fetch, uhttpd
 Source: /feed/packages/shared-state
 SourceName: shared-state
 Section: opt
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 URL: http://libremesh.org
 Maintainer: Gioacchino Mazzurco <gio@altermundi.net>
 Architecture: all
 Installed-Size: 40960
-Filename: shared-state_26.325.15375~7a0c438_all.ipk
-Size: 6008
-SHA256sum: 5f3fa55eaef6dd4537323072379333c28c7b5e77154aadb81c66cbd0236baca0
+Filename: shared-state_26.350.31312~682d88d_all.ipk
+Size: 6000
+SHA256sum: 2b4b8f1b6e91b848a25592106fe441a4d5e3e8260de06dec1b476850c5b6bc40
 Description:  LiMe style minimal unsecured CRDT to share light state between nodes
 
 Package: soporteremoto
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, zerotier, auto-usb-wwan, kmod-ath9k-htc, ath9k-htc-firmware
 Source: /feed/packages/soporteremoto
 SourceName: soporteremoto
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 10240
-Filename: soporteremoto_26.325.15375~7a0c438_all.ipk
+Filename: soporteremoto_26.350.31312~682d88d_all.ipk
 Size: 3429
-SHA256sum: 717eeb8182c8a50418971f8da52f3cd212f485dd05e06fd12e2a945c3ed377aa
+SHA256sum: 290c1573eed8a459bccc39cb8400c44bff248b6121820e968f9e301859bc881f
 Description:  Installs auto-usb-wwan to provide a zero-configuration WWAN via USB dongle
  zerotier to provide VPN transport
  and installs a predefined set of ssh authorized_keys of AlterMundi members
  that will be granted root access
 
 Package: ubus-lime-batman-adv
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, batctl, lua, libubox-lua, libubus-lua, luci-lib-nixio, lime-system, luci-lib-jsonc
 Source: /feed/packages/ubus-lime-batman-adv
 SourceName: ubus-lime-batman-adv
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Marcos Gutierrez <gmarcos87@gmail.com>
 Architecture: all
 Installed-Size: 10240
-Filename: ubus-lime-batman-adv_26.325.15375~7a0c438_all.ipk
-Size: 2020
-SHA256sum: 6345c1c26e36e6794c0d66dae20b1bed7dcefb406ecee65b4b52ce4bd9684ab3
+Filename: ubus-lime-batman-adv_26.350.31312~682d88d_all.ipk
+Size: 2015
+SHA256sum: fc7e8caa4263400c20406a742e8402c8792baf482d89bcdf6b7ee42745cea6c3
 Description:  B.A.T.M.A.N.-Adv ubus status module
 
 Package: ubus-lime-groundrouting
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libubox-lua, libubus-lua, libuci-lua, lime-system, luci-lib-jsonc
 Source: /feed/packages/ubus-lime-groundrouting
 SourceName: ubus-lime-groundrouting
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Marcos Gutierrez <gmarcos87@gmail.com>
 Architecture: all
 Installed-Size: 10240
-Filename: ubus-lime-groundrouting_26.325.15375~7a0c438_all.ipk
-Size: 1937
-SHA256sum: 3df90675668b0becad5616070158cc07ef421d4e2072db661ee30d9c45dbf9d0
+Filename: ubus-lime-groundrouting_26.350.31312~682d88d_all.ipk
+Size: 1935
+SHA256sum: 60b29b45fe494a7e0b66d55e6575e9adca1a3bb191fc7bc467562e5dc1c16b93
 Description:  Libremap ubus ground routing module
 
 Package: ubus-lime-location
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libubox-lua, libubus-lua, libuci-lua, lime-system, luci-lib-jsonc
 Source: /feed/packages/ubus-lime-location
 SourceName: ubus-lime-location
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Marcos Gutierrez <gmarcos87@gmail.com>
 Architecture: all
 Installed-Size: 20480
-Filename: ubus-lime-location_26.325.15375~7a0c438_all.ipk
-Size: 2845
-SHA256sum: dc8af67831a479d7b315ae877f4cadf436540c132cd4f6bbe9d4ee2dc81a31a7
+Filename: ubus-lime-location_26.350.31312~682d88d_all.ipk
+Size: 2842
+SHA256sum: f67eb79d0a51b368f3089dc698fe6abbdb4bc12a85d57beab674e898e13b2e73
 Description:  Libremap ubus status module
 
 Package: ubus-lime-metrics
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libubox-lua, libubus-lua, luci-lib-jsonc, netperf, mtr, check-internet, lime-system, ubus-lime-utils
 Source: /feed/packages/ubus-lime-metrics
 SourceName: ubus-lime-metrics
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: ubus-lime-metrics_26.325.15375~7a0c438_all.ipk
-Size: 3488
-SHA256sum: 0ff0ad8da33761d45d235edccdd3fbc526b76b212e20f1e331a964fb57700968
+Filename: ubus-lime-metrics_26.350.31312~682d88d_all.ipk
+Size: 3487
+SHA256sum: ec7e3a8cbdcc0c08ccc295caa1eaba426572afd1110263d792b1c8ead3de9757
 Description:  Metrics ubus module
 
 Package: ubus-lime-openairview
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libubox-lua, libubus-lua, libiwinfo-lua, luci-lib-nixio, luci-lib-jsonc, lime-system
 Source: /feed/packages/ubus-lime-openairview
 SourceName: ubus-lime-openairview
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Marcos Gutierrez <gmarcos87@gmail.com>
 Architecture: all
 Installed-Size: 10240
-Filename: ubus-lime-openairview_26.325.15375~7a0c438_all.ipk
-Size: 2094
-SHA256sum: e24927dd982a2ee520d6a9564972666206b522f68b0c97d0f58e0f8e026b39d5
+Filename: ubus-lime-openairview_26.350.31312~682d88d_all.ipk
+Size: 2090
+SHA256sum: 20ae6b8e08b52b27276902f7007a7548aa513c91db44130e234cb98259a55ebf
 Description:  Openairview ubus module
 
 Package: ubus-lime-utils
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, libubox-lua, libubus-lua, uci, lime-system, libiwinfo-lua, cgi-io, rpcd-mod-file, luci-lib-jsonc, rpcd
 Source: /feed/packages/ubus-lime-utils
 SourceName: ubus-lime-utils
 Section: ubus
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 61440
-Filename: ubus-lime-utils_26.325.15375~7a0c438_all.ipk
-Size: 9081
-SHA256sum: e71c06c57c74e3a56868924dcbefd4f48cb4954c7152e73d9227fbece8c97554
+Filename: ubus-lime-utils_26.350.31312~682d88d_all.ipk
+Size: 9078
+SHA256sum: 969c0eae3cbf75db2580ed189badaaa2d1b3f5ad471c760432ab16fa731b7a9d
 Description:  LIbremesh ubus utils module
 
 Package: ubus-tmate
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, tmate, lime-system, luci-lib-jsonc
 Source: /feed/packages/ubus-tmate
 SourceName: ubus-tmate
 Section: net
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Nicolas Pace <nicopace@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: ubus-tmate_26.325.15375~7a0c438_all.ipk
-Size: 2164
-SHA256sum: c430b4bf2408c4f79e969916589410e5061cb2f5412533f06932cd327ae9aafd
+Filename: ubus-tmate_26.350.31312~682d88d_all.ipk
+Size: 2162
+SHA256sum: 9cb44044f30a17fca2cc4fd49e1c12fd1c59ee1d3e5c8a2de6ece016917d7b68
 Description:  It allows to create remote sessions over tmate through ubus.
 
 Package: watchping
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc
 Source: /feed/packages/watchping
 SourceName: watchping
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Gui Iribarren <gui@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: watchping_26.325.15375~7a0c438_all.ipk
-Size: 3424
-SHA256sum: f1eab1c520fe2b8808f6a74ceb5080ad0bf3e0b81d5e6b58c0b551082f4270cc
+Filename: watchping_26.350.31312~682d88d_all.ipk
+Size: 3419
+SHA256sum: 10b22fde41517e37cb0a210b8c46972cd93b2367fc8a4d28b9c2f8b4b95e9a8c
 Description:  Checks reachability of given host(s) through particular interface(s) (e.g. 8.8.8.8 on WAN).
  Action hooks are run from /etc/watchping/*.d/
  Configuration is done in /etc/config/system.
 
 Package: wifi-unstuck-wa
-Version: 26.325.15375~7a0c438
+Version: 26.350.31312~682d88d
 Depends: libc, lua, lime-system, luci-lib-nixio
 Source: /feed/packages/wifi-unstuck-wa
 SourceName: wifi-unstuck-wa
 Section: utils
-SourceDateEpoch: 1795234575
+SourceDateEpoch: 1797410512
 Maintainer: Santiago Piccinini <spiccinini@altermundi.net>
 Architecture: all
 Installed-Size: 20480
-Filename: wifi-unstuck-wa_26.325.15375~7a0c438_all.ipk
-Size: 2217
-SHA256sum: 66eadead0a65e4057b14fe4211fb64d446d07e4f5e10159cc1273b9d28eff81a
+Filename: wifi-unstuck-wa_26.350.31312~682d88d_all.ipk
+Size: 2210
+SHA256sum: 1923d7c69701d15947fef836580d0adb730e1fbe21789ea9d82dda1e2b590f7f
 Description:  This wifi-unstuck-wa is a collection of workarounds to radio and/or
  radio driver bugs.
 
